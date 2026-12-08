@@ -1,0 +1,16 @@
+.DS_Store
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.jks
+*.keystore
+*.p12
+google-services.json
+GoogleService-Info.plist
+
+# Local-only legal and operational material
+/LEGAL_PENDING.md
+/DEPLOYMENT.md
+/.private/
