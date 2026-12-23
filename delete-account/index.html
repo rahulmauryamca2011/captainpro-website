@@ -3,25 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'none'; frame-src 'none'">
   <meta name="theme-color" content="#ffffff">
   <title>Account Deletion | CaptainPro</title>
-  <meta name="description" content="Account deletion requests cannot currently be submitted through the CaptainPro website.">
+  <meta name="description" content="How to request CaptainPro account deletion and what happens to your data.">
   <link rel="canonical" href="https://captainpro.subnex.in/delete-account/">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CaptainPro">
   <meta property="og:title" content="Account Deletion | CaptainPro">
-  <meta property="og:description" content="Account deletion requests cannot currently be submitted through the CaptainPro website.">
+  <meta property="og:description" content="How to request CaptainPro account deletion and what happens to your data.">
   <meta property="og:url" content="https://captainpro.subnex.in/delete-account/">
   <meta property="og:image" content="https://captainpro.subnex.in/assets/images/captainpro-logo.png">
   <meta property="og:image:alt" content="CaptainPro cricket team management logo">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Account Deletion | CaptainPro">
-  <meta name="twitter:description" content="Account deletion requests cannot currently be submitted through the CaptainPro website.">
+  <meta name="twitter:description" content="How to request CaptainPro account deletion and what happens to your data.">
   <meta name="twitter:image" content="https://captainpro.subnex.in/assets/images/captainpro-logo.png">
   <meta name="twitter:image:alt" content="CaptainPro cricket team management logo">
   <meta name="robots" content="noindex,follow">
   <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/legal.css">
+  <link rel="stylesheet" href="/assets/css/delete-account.css">
   <script src="/assets/js/main.js" defer></script>
 </head>
 <body>
@@ -31,15 +35,43 @@
   <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span class="menu-lines" aria-hidden="true"></span>Menu</button>
   <nav id="site-nav" class="nav" aria-label="Main navigation"><a href="/">Home</a><a href="/features/">Features</a><a href="/#how-it-works">How It Works</a><a href="/support/">Support</a><a class="button button-small" href="/#download">Download App</a></nav>
 </div></header>
-<main id="main" tabindex="-1">
-<section class="page-hero"><div class="wrap narrow"><h1>Account Deletion</h1><p class="intro">Account deletion requests cannot currently be submitted through the CaptainPro website.</p></div></section>
-<section class="section"><div class="wrap content"><h2>Account deletion requests</h2><p>Account deletion requests cannot currently be submitted through this website. A request channel and instructions will be posted here once they are available.</p><p>There is no request form on this page. See <a href="/support/">Contact and Support</a> for the current status.</p></div></section>
+<main id="main" class="legal-main" tabindex="-1">
+<section class="legal-hero"><div class="wrap content"><a class="legal-back" href="/legal/">Legal &amp; Privacy Centre</a><h1>Account Deletion</h1><p class="legal-meta">Version 1.1 · Effective 23 December 2026</p><p class="intro">Request deletion by email without reinstalling the app.</p></div></section>
+<section class="section deletion-section"><div class="wrap content deletion-layout">
+  <section class="deletion-card" aria-labelledby="request-heading">
+    <h2 id="request-heading" tabindex="-1">Request account deletion</h2>
+    <p id="availability" role="status">Automated phone verification is unavailable.</p>
+    <p class="deletion-support"><a href="mailto:devcaptainpro@gmail.com?subject=CaptainPro%20account%20deletion%20request">Request deletion of an existing CaptainPro account by email</a> or write to devcaptainpro@gmail.com. Send only your request to start. Never email passwords, verification codes, private receipts or payment details. Support must verify your identity and obtain explicit confirmation before processing deletion. <a href="/support/">Help &amp; Appeals</a></p>
+  </section>
+</div></section>
+<article class="wrap content legal-document" aria-label="Account deletion disclosures">
+<section><h2>How deletion will work</h2>
+<p><strong>Account deletion.</strong> Our team processes verified requests. We aim to finish promptly, within 30 calendar days of verified submission. There is no mandatory waiting period. We will notify you of delays before the applicable deadline and update you every seven calendar days while your case remains open. Your private receipt will work until 90 calendar days after completion. Earlier applicable statutory deadlines take precedence.</p>
+<p>We will first seek a willing eligible captain. Another eligible member can accept promotion and ownership. A successor must explicitly agree. We will escalate unresolved transfers by day 7, begin archival review by day 14 and aim to resolve them by day 30. An independent authorized reviewer will handle disputes. Where necessary we may restrict team operations so unresolved issues do not indefinitely delay personal deletion. We do not automatically delete a team or transfer anyone’s financial obligations.</p>
+<p>You can request deletion even if you have an outstanding balance or own a team. We will verify that you control the account, show what will change and ask you to confirm. You can stop before submitting. After we accept your verified request you will lose access, including on other devices. A pending request means processing is under way. It does not confirm deletion.</p>
+<p>Keep your reference and private status code secure. Where private status tracking is enabled, use the code after signing out. For questions about retained records or review dates, contact support with the reference only. Never send your private status code or an OTP.</p>
+</section>
+<section><h2>Your account, teams and records</h2>
+<p>We remove your Firebase sign-in identity, direct profile and contact details, personal settings, device registrations and private media. We will remove personal eligibility and acceptance evidence unless a documented legal duty or specific hold applies. Document texts, versions and hashes can remain independently of your identity.</p>
+<p>We will not delete an entire team just because you leave. Future selections may be released. Completed match records and necessary accounting history may remain in minimized form. We will restrict any information that can still identify you and explain why it remains. A dispute does not stop removal of unrelated information.</p>
+<p>CaptainPro records payments made outside the app. Deletion does not pay a fee, issue a refund, cancel a claim, transfer an advance or move money. Keep a private copy of any records you need before confirmation. A later account, if registration is available, does not restore the previous account.</p>
+</section>
+<section><h2>Remaining copies</h2>
+<p>Encrypted Amazon S3 backups are scheduled to expire after 2 days for six-hour copies, 30 days for daily copies and 84 days for weekly copies. Older versions are scheduled to expire 1 day after becoming noncurrent. These periods run from creation or version change, independently of your request. Removal can take longer. Before a restored copy returns to use, we must reapply recorded restrictions and deletions.</p>
+<p>For help, privacy requests or grievances, contact devcaptainpro@gmail.com. We aim to provide an initial response within 48 calendar hours of receipt, including weekends and holidays. Resolution time depends on the issue. Applicable statutory requirements take precedence. Never send OTPs, passwords, UPI PINs or private status codes.</p>
+</section>
+<section><h2>Assisted deletion and support</h2>
+<p>If deletion is available in your version of CaptainPro, open Profile → App Settings → Help &amp; Legal → Delete My Account. Verify your registered number, review the effects and save your private receipt code before confirming. Without the app, use the <a href="/delete-account/">account deletion page</a> to email a request. Support must verify that you control an existing account and obtain your explicit confirmation. Email alone cannot authorize deletion. Never email a password, verification code, private receipt or financial details. If you have lost access to your number, tell support.</p>
+<p>We remove your account, personal contributions including shared uploads, profile and provider identity, subject to specific legal duties. We request deletion from relevant service providers. Other people’s independently owned content remains. Where shared history can be kept without identifying you, we remove links to you. If law requires us to keep identifiable records, we explain the category, reason and duration. Contact us about lost account access or a lost receipt. Never send a verification code.</p>
+<p>DELTASOLVER SERVICES PRIVATE LIMITED • Grievance Officer Rahul Maurya, Founder<br>1825, SKA GreenArch, Sector 16B, Noida Extension, Uttar Pradesh 201306, India<br>devcaptainpro@gmail.com • Monday to Saturday, 10 AM to 6 PM IST. We aim to respond within 48 calendar hours. Earlier applicable legal deadlines prevail.</p>
+</section>
+</article>
 </main>
 <footer class="site-footer"><div class="wrap">
   <div class="footer-main">
     <div><a class="brand" href="/" aria-label="CaptainPro home"><img src="/assets/images/captainpro-emblem.png" alt="" width="48" height="42"><span>Captain<span>Pro</span></span></a><p>Cricket team management for captains and players.</p></div>
-    <nav aria-label="Footer navigation"><a href="/features/">Features</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms and Conditions</a><a href="/delete-account/">Account Deletion</a><a href="/support/">Contact and Support</a></nav>
-  </div><div class="footer-bottom">© 2026 CaptainPro</div>
+    <nav aria-label="Footer navigation"><a href="/legal/">Legal &amp; Privacy Centre</a><a href="/features/">Features</a><a href="/privacy-policy/">Privacy Policy</a><a href="/terms/">Terms and Conditions</a><a href="/delete-account/">Account Deletion</a><a href="/support/">Contact and Support</a></nav>
+  </div><div class="footer-bottom">© 2026 DELTASOLVER SERVICES PRIVATE LIMITED</div>
 </div></footer>
 </body>
 </html>

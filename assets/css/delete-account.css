@@ -1,0 +1,31 @@
+.deletion-section { background: #f4f9ff; }
+.deletion-layout { display: grid; gap: 1rem; }
+.deletion-card {
+  display: grid;
+  gap: .85rem;
+  padding: clamp(1rem, 4vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+.deletion-card h2 { font-size: clamp(1.35rem, 4vw, 1.75rem); }
+.deletion-card form { display: grid; gap: .65rem; }
+.deletion-card input:not([type="checkbox"]) {
+  width: 100%; min-width: 0; min-height: 2.75rem;
+  padding: .55rem .75rem; border: 1px solid #a8bad0;
+  border-radius: .55rem; font: inherit; color: var(--ink); background: var(--paper);
+}
+.deletion-card button { justify-self: start; font-family: inherit; cursor: pointer; }
+.deletion-card button:disabled { opacity: .65; cursor: default; transform: none; }
+.deletion-card .deletion-danger { background: #ad1825; border-color: #ad1825; }
+.deletion-card .deletion-danger:hover { background: #8b1420; }
+.number-field { display: grid; align-items: center; grid-template-columns: auto minmax(0, 1fr); gap: .6rem; }
+.number-field span { padding-inline: .65rem; border-left: 3px solid var(--orange); }
+.deletion-check { display: flex; align-items: baseline; gap: .65rem; padding-block: .4rem; }
+.deletion-check input { flex: none; width: 1.05rem; height: 1.05rem; accent-color: var(--blue); }
+.deletion-details { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .25rem .75rem; }
+.deletion-details dt { font-weight: 650; }
+.deletion-details dd { margin: 0; overflow-wrap: anywhere; }
+.deletion-message:empty { display: none; }
+.deletion-support { padding: .25rem .5rem; overflow-wrap: anywhere; }
